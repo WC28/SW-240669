@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>แนวทาง Admit ระยะสั้น — สรุปเพื่อการประชุม</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&family=Noto+Serif+Thai:wght@600;700&display=swap');
+
+  :root{
+    --ink:#1c2b2e;
+    --paper:#f6f4ee;
+    --teal:#1f6f64;
+    --teal-deep:#123f3a;
+    --amber:#c97a3a;
+    --line:#d8d2c2;
+    --soft:#ece8db;
+  }
+
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Noto Sans Thai',sans-serif;
+    display:flex;
+    justify-content:center;
+    padding:18px;
+  }
+
+  .page{
+    width:1000px;
+    max-width:100%;
+    background:#fffdf8;
+    border:1px solid var(--line);
+    box-shadow:0 1px 3px rgba(0,0,0,0.06);
+    padding:34px 42px 28px;
+  }
+
+  header{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+    border-bottom:3px solid var(--teal-deep);
+    padding-bottom:12px;
+    margin-bottom:18px;
+  }
+  .eyebrow{
+    font-size:11px;
+    letter-spacing:0.12em;
+    color:var(--amber);
+    font-weight:700;
+    text-transform:uppercase;
+  }
+  h1{
+    font-family:'Noto Serif Thai',serif;
+    font-size:25px;
+    font-weight:700;
+    color:var(--teal-deep);
+    margin:4px 0 0;
+    line-height:1.25;
+  }
+  .meta{
+    text-align:right;
+    font-size:11.5px;
+    color:#6b6354;
+    line-height:1.6;
+  }
+
+  .objective{
+    background:var(--teal-deep);
+    color:#f3efe2;
+    border-radius:4px;
+    padding:12px 16px;
+    font-size:13px;
+    line-height:1.6;
+    margin-bottom:18px;
+  }
+  .objective b{color:#ffe3b8;}
+
+  .cols{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:18px;
+    margin-bottom:16px;
+  }
+
+  .case{
+    border:1px solid var(--line);
+    border-radius:4px;
+    padding:13px 15px;
+    background:var(--soft);
+  }
+  .case h3{
+    margin:0 0 8px;
+    font-size:14px;
+    color:var(--teal-deep);
+    display:flex;
+    align-items:center;
+    gap:8px;
+  }
+  .tag{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    width:20px;height:20px;
+    border-radius:50%;
+    background:var(--teal);
+    color:#fff;
+    font-size:11px;
+    font-weight:700;
+    flex-shrink:0;
+  }
+  .case ul{margin:0;padding-left:18px;font-size:12px;line-height:1.65;}
+  .case li{margin-bottom:3px;}
+
+  .role-row{
+    display:flex;
+    gap:10px;
+    margin-bottom:16px;
+  }
+  .role{
+    flex:1;
+    border-left:3px solid var(--amber);
+    padding:6px 12px;
+    font-size:11.5px;
+    line-height:1.55;
+    background:#fffaf0;
+  }
+  .role b{display:block;color:var(--teal-deep);font-size:12px;margin-bottom:2px;}
+
+  .open-issues{
+    background:#fdf2e3;
+    border:1px dashed #cf9a55;
+    border-radius:4px;
+    padding:10px 14px;
+    font-size:11.5px;
+    margin-bottom:18px;
+  }
+  .open-issues b{color:var(--amber);}
+
+  h2.section-title{
+    font-family:'Noto Serif Thai',serif;
+    font-size:16px;
+    color:var(--teal-deep);
+    border-bottom:1px solid var(--line);
+    padding-bottom:6px;
+    margin:0 0 10px;
+  }
+
+  table{
+    width:100%;
+    border-collapse:collapse;
+    font-size:11.3px;
+    margin-bottom:16px;
+  }
+  table th{
+    background:var(--teal-deep);
+    color:#f3efe2;
+    text-align:left;
+    padding:6px 10px;
+    font-weight:600;
+  }
+  table td{
+    padding:6px 10px;
+    border-bottom:1px solid var(--line);
+    vertical-align:top;
+    line-height:1.5;
+  }
+  table tr:nth-child(even) td{background:#faf8f1;}
+  table td:first-child{
+    font-weight:600;
+    color:var(--teal);
+    white-space:nowrap;
+    width:140px;
+  }
+
+  .questions{
+    display:flex;
+    gap:10px;
+  }
+  .q{
+    flex:1;
+    background:var(--teal);
+    color:#fff;
+    border-radius:4px;
+    padding:9px 11px;
+    font-size:11.2px;
+    line-height:1.5;
+    position:relative;
+  }
+  .q .n{
+    position:absolute;
+    top:-10px;left:-6px;
+    background:var(--amber);
+    color:#fff;
+    width:20px;height:20px;
+    border-radius:50%;
+    font-size:11px;
+    font-weight:700;
+    display:flex;align-items:center;justify-content:center;
+  }
+
+  footer{
+    margin-top:16px;
+    padding-top:8px;
+    border-top:1px solid var(--line);
+    font-size:10.5px;
+    color:#8a8270;
+    display:flex;
+    justify-content:space-between;
+  }
+
+  @media print{
+    body{background:#fff;padding:0;}
+    .page{box-shadow:none;border:none;width:auto;}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <div>
+      <div class="eyebrow">เอกสารหารือ · งานสังคมสงเคราะห์ & หอผู้ป่วย</div>
+      <h1>แนวทางใหม่: Admit ระยะสั้น &amp; การส่งกลับผู้ป่วย</h1>
+    </div>
+    <div class="meta">สรุปจากการประชุมทีม<br>สำหรับนำเสนอ · 1 หน้า</div>
+  </header>
+
+  <div class="objective">
+    <b>วัตถุประสงค์ :</b> ลดขั้นตอนและระยะเวลารอคอยที่ OPD โดยไม่ต้องให้นักสังคมสงเคราะห์พบญาติทุกราย
+    ก่อน Admit — ป้องกันการให้บริการซ้ำซ้อนระหว่างช่วงก่อนและหลัง Discharge
+  </div>
+
+  <div class="cols">
+    <div class="case">
+      <h3><span class="tag">1</span> ตกลงล่วงหน้าตอนรับใหม่</h3>
+      <ul>
+        <li>แพทย์แจ้งกำหนดวันรับกลับให้ญาติทราบตั้งแต่วัน admit</li>
+        <li>ญาติไม่สะดวกมารับเอง → ฝากเงิน "ค่ารถ" กับพยาบาล</li>
+        <li>เซ็นยินยอมในใบยินยอมรับการรักษา (ใช้ฉบับเดิม)</li>
+        <li>ถึงวัน discharge → แจ้งนักสังคมไปประเมินส่งกลับด้วยเงินที่ฝากไว้</li>
+      </ul>
+    </div>
+    <div class="case">
+      <h3><span class="tag">2</span> เกิดปัญหาภายหลัง</h3>
+      <ul>
+        <li>ถึงกำหนดแล้วญาติไม่มา หรือติดต่อไม่ได้</li>
+        <li>แจ้งนักสังคมสงเคราะห์เข้าสู่กระบวนการติดตามญาติ</li>
+        <li>ประเมินส่งกลับ โดยใช้ <b>เงินกองทุนโรงพยาบาล</b> หากไม่มีเงินฝาก</li>
+        <li>นักสังคมเข้าเฉพาะเคสนี้ — ไม่ต้องพบทุกเคส</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="role-row">
+    <div class="role"><b>พยาบาลรับใหม่</b>ให้ข้อมูล ตกลงวันรับกลับ รับฝากเงิน และให้ญาติเซ็นยินยอม</div>
+    <div class="role"><b>นักสังคมสงเคราะห์</b>เข้าเฉพาะกรณีญาติไม่มาตามนัด / ต้องประเมินส่งกลับ</div>
+    <div class="role"><b>แพทย์</b>กำหนดและต่อรองวัน discharge กับญาติตั้งแต่ต้น</div>
+  </div>
+
+  <div class="open-issues">
+    <b>ค้างจากที่ประชุม :</b> ช่วงเวลาที่ "รู้แน่ชัด" ว่าจะ discharge วันไหนเกิดขึ้นตอนไหน ·
+    หน่วยงานรับผิดชอบเก็บเงินฝาก (วอร์ด/กลุ่มการพยาบาล) · ยังไม่ได้ปรึกษานิติกรเรื่องสถานะเงินฝาก
+  </div>
+
+  <h2 class="section-title">ข้อเสนอเพิ่มเติมเพื่อหารือ</h2>
+  <table>
+    <tr><th>ประเด็น</th><th>ข้อเสนอ</th></tr>
+    <tr><td>จุดยืนยันวันรับกลับ</td><td>ให้พยาบาลรับใหม่บันทึกวันคาด discharge / วันรับกลับลงระบบทันทีที่แพทย์แจ้ง เพื่อมีจุดอ้างอิงเดียวที่ชัดเจน</td></tr>
+    <tr><td>แบบฟอร์มฝากเงิน</td><td>ออกใบรับฝากเงินค่าเดินทางแยกเฉพาะ มีเลขที่ใบ จำนวนเงิน ผู้รับฝาก-ผู้ฝาก และลายเซ็นทั้งสองฝ่าย</td></tr>
+    <tr><td>การเก็บเงิน</td><td>นำเข้าระบบเงินรับฝากของกลุ่มการเงิน/การคลัง ออกใบเสร็จชั่วคราว แล้วเบิกคืนเป็นค่ารถตอนส่งกลับจริง</td></tr>
+    <tr><td>ที่ปรึกษากฎหมาย</td><td>นำร่างขั้นตอนและแบบฟอร์มเสนอนิติกรตรวจสอบก่อนใช้จริงทุกครั้ง</td></tr>
+    <tr><td>เกณฑ์คัดเคส</td><td>ใช้แบบประเมินความเสี่ยงการทอดทิ้งผู้ป่วยที่มีอยู่ คัดเฉพาะเคสไม่มีปัญหาสังคมเข้า flow นี้</td></tr>
+    <tr><td>กรอบเวลาติดตาม</td><td>กำหนดชัดเจน เช่น ญาติไม่มาภายใน 24 ชม. หลังนัด → วอร์ดแจ้งนักสังคมทันที</td></tr>
+    <tr><td>ทดลองใช้ระบบ</td><td>ทดลอง 1 เดือน แล้วประชุมประเมินผล (จำนวนเคส ปัญหาที่พบ ระยะเวลารอคอยที่ลดลง) ก่อนใช้ถาวร</td></tr>
+  </table>
+
+  <h2 class="section-title">คำถามเปิดสำหรับการประชุมครั้งถัดไป</h2>
+  <div class="questions">
+    <div class="q"><span class="n">1</span>ใครรับผิดชอบบันทึก/ติดตามวันนัดรับกลับ?</div>
+    <div class="q"><span class="n">2</span>เงินฝากของญาติควรอยู่ในระบบบัญชีของหน่วยงานใด?</div>
+    <div class="q"><span class="n">3</span>ต้องรอนิติกรก่อนเริ่มใช้ หรือทดลองคู่ขนานได้?</div>
+    <div class="q"><span class="n">4</span>วัดผลความสำเร็จของระบบใหม่ด้วยตัวชี้วัดอะไร?</div>
+  </div>
+
+  <footer>
+    <span>สรุปจากถอดเสียงการประชุมทีมสังคมสงเคราะห์ / หอผู้ป่วย</span>
+    <span>เอกสาร 1 หน้า สำหรับการนำเสนอ</span>
+  </footer>
+
+</div>
+</body>
+</html>
